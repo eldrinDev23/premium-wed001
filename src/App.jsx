@@ -91,8 +91,8 @@ function App() {
             <Couple data={activeData} />
             <Story data={activeData} />
             <Events data={activeData} />
-            <Rsvp data={activeData} />
-            <Wishes data={activeData} />
+            {/* <Rsvp data={activeData} />
+            <Wishes data={activeData} /> */}
           </main>
           <Footer data={activeData} />
         </>
